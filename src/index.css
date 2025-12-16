@@ -1,0 +1,10 @@
+/* This document is where Tailwind is imported to be used by the entire React project */
+@import "tailwindcss";
+
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-width: 320px;
+  min-height: 100vh;
+}
